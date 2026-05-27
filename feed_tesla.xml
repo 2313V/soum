@@ -23,15 +23,15 @@ Histórico completo, certificado e sem acidentes. Garantia contratual de 18 mese
       <dataAtualizacao>2026-05-27T10:00:00</dataAtualizacao>
       <fotos>
         <!-- Frente — landscape 1600x1200 -->
-        <foto>https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=1600&h=1200&fit=crop&crop=center</foto>
+        <foto>https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=1600&amp;h=1200&amp;fit=crop&amp;crop=center</foto>
         <!-- Lateral — landscape 1600x1200 -->
-        <foto>https://images.unsplash.com/photo-1617788138017-80ad40651399?w=1600&h=1200&fit=crop&crop=center</foto>
+        <foto>https://images.unsplash.com/photo-1617788138017-80ad40651399?w=1600&amp;h=1200&amp;fit=crop&amp;crop=center</foto>
         <!-- Traseira — landscape 800x600 -->
-        <foto>https://images.unsplash.com/photo-1536700503339-1e4b06520771?w=800&h=600&fit=crop&crop=center</foto>
+        <foto>https://images.unsplash.com/photo-1536700503339-1e4b06520771?w=800&amp;h=600&amp;fit=crop&amp;crop=center</foto>
         <!-- Interior — landscape 1200x900 -->
-        <foto>https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&h=900&fit=crop&crop=center</foto>
+        <foto>https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&amp;h=900&amp;fit=crop&amp;crop=center</foto>
         <!-- Pormenor — landscape 1600x1200 -->
-        <foto>https://images.unsplash.com/photo-1571987502227-9231b837d92a?w=1600&h=1200&fit=crop&crop=center</foto>
+        <foto>https://images.unsplash.com/photo-1571987502227-9231b837d92a?w=1600&amp;h=1200&amp;fit=crop&amp;crop=center</foto>
       </fotos>
       <caracteristicas>
         <item>Cruise control adaptativo</item>
