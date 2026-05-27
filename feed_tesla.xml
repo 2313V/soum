@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed>
+  <carros>
+
+    <carro>
+      <id>T001</id>
+      <marca>Tesla</marca><make>Tesla</make>
+      <modelo>Model 3</modelo><model>Model 3</model>
+      <versao>Long Range AWD</versao><version>Long Range AWD</version>
+      <ano>2022</ano><year>2022</year>
+      <mes>4</mes><month>4</month>
+      <km>28500</km><kms>28500</kms>
+      <combustivel>Elétrico</combustivel><fuel>Elétrico</fuel>
+      <potencia>351</potencia><power>351</power>
+      <cilindrada>0</cilindrada>
+      <caixa>Automática</caixa><transmission>Automática</transmission>
+      <preco>36900</preco><price>36900</price>
+      <descricao>Tesla Model 3 Long Range AWD na cor branca pérola, em estado impecável. Com apenas 28.500 km, este exemplar único combina performance, autonomia e tecnologia de ponta.
+
+Autonomia real de 570 km (WLTP), carregamento rápido via Supercharger, Autopilot activo com navegação autónoma em autoestrada. Interior minimalista com ecrã central de 15", tecto de vidro panorâmico e sistema de som premium.
+
+Histórico completo, certificado e sem acidentes. Garantia contratual de 18 meses incluída. Financiamento disponível até 96 meses. Aceitamos retomas.</descricao>
+      <dataAtualizacao>2026-05-27T10:00:00</dataAtualizacao>
+      <fotos>
+        <!-- Frente — landscape 1600x1200 -->
+        <foto>https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=1600&h=1200&fit=crop&crop=center</foto>
+        <!-- Lateral — landscape 1600x1200 -->
+        <foto>https://images.unsplash.com/photo-1617788138017-80ad40651399?w=1600&h=1200&fit=crop&crop=center</foto>
+        <!-- Traseira — landscape 800x600 -->
+        <foto>https://images.unsplash.com/photo-1536700503339-1e4b06520771?w=800&h=600&fit=crop&crop=center</foto>
+        <!-- Interior — landscape 1200x900 -->
+        <foto>https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&h=900&fit=crop&crop=center</foto>
+        <!-- Pormenor — landscape 1600x1200 -->
+        <foto>https://images.unsplash.com/photo-1571987502227-9231b837d92a?w=1600&h=1200&fit=crop&crop=center</foto>
+      </fotos>
+      <caracteristicas>
+        <item>Cruise control adaptativo</item>
+        <item>Mudança de faixa</item>
+        <item>Travagem automática de emergência</item>
+        <item>Câmara 360</item>
+        <item>Câmara traseira</item>
+        <item>Sensores de estacionamento</item>
+        <item>Detector de fadiga</item>
+        <item>Carregamento wireless para telefone</item>
+        <item>Ecrã táctil</item>
+        <item>Internet</item>
+        <item>Arranque sem chave</item>
+        <item>Abertura sem chave</item>
+        <item>Bancos aquecidos</item>
+        <item>Climatronic</item>
+        <item>Teto panorâmico</item>
+        <item>Sistema de som premium</item>
+        <item>Apple CarPlay</item>
+        <item>Android Auto</item>
+      </caracteristicas>
+    </carro>
+
+  </carros>
+</feed>
